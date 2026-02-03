@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel", "cython>=0.29", "numpy>=1.20"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amid"
+version = "1.0.0"
+description = "Adaptive Mutual Information Diagnostics for ML Models"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "AMID Team", email = "amid@example.com"}
+]
+keywords = ["machine-learning", "diagnostics", "mutual-information", "model-evaluation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Cython",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.20.0",
+    "pandas>=1.3.0",
+    "scikit-learn>=1.0.0",
+    "scipy>=1.7.0",
+    "matplotlib>=3.4.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "cython>=0.29.0",
+    "pytest>=7.0.0",
+    "xgboost>=1.5.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/asudjianto-xml/amid"
+Documentation = "https://github.com/asudjianto-xml/amid#readme"
+Repository = "https://github.com/asudjianto-xml/amid"
+
+[tool.setuptools]
+packages = ["amid"]
+
+[tool.setuptools.package-data]
+amid = ["*.pyx", "*.pxd"]

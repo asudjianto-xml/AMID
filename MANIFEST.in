@@ -1,0 +1,19 @@
+# Include compiled extensions
+include amid/*.pyd
+include amid/*.so
+
+# Include Python stub files
+include amid/*.py
+
+# Exclude Cython source files from source distribution
+# (comment these out if you want to distribute source)
+exclude amid/*.pyx
+exclude amid/*.c
+
+# Include documentation
+include README.md
+include LICENSE
+
+# Exclude development files
+exclude *.pyc
+exclude __pycache__
