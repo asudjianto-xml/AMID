@@ -54,7 +54,7 @@ Score           │   noisy)    │  learnable) │
 
 ### Component Details
 
-#### CARF (Centrality-Aware Random Forest)
+#### CARF (Conditional Adversarial Random Forest)
 - Unsupervised density estimation using random forests
 - Identifies samples in sparse/unusual regions of feature space
 - High scores indicate potential coverage gaps in training data
@@ -111,7 +111,7 @@ y_pred = model.predict(X.iloc[idx["test"]])
 ### Core Classes
 
 #### `CARF(n_estimators=200, max_depth=12, min_samples_leaf=20, random_state=0, ...)`
-Geometry scoring using Centrality-Aware Random Forest.
+Geometry scoring using Conditional Adversarial Random Forest.
 
 **Methods:**
 - `fit(X)`: Fit the CARF model on data
